@@ -18,6 +18,8 @@
 
 **[팀 프로젝트 전체 저장소 →](https://github.com/snmnhk/My-little-foreign-friend)**
 
+**[나만의 작은 외국인 친구 · 시연 영상 보기 ▶](https://www.youtube.com/watch?v=OsJ4aIGtN04)**
+
 ### Character IP WebApp · 캐릭터 IP 유사도 판별
 
 AI/클라우드 온캠퍼스 인턴십 6팀 프로젝트입니다. 상품 사진에서 YOLO로 영역을 검출하고, DINOv2와 학습 판별층을 활용해 10종 캐릭터와의 유사도를 분석합니다. 전체 이미지와 사용자가 선택한 영역을 분석할 수 있습니다.
